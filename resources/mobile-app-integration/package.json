@@ -1,0 +1,20 @@
+{
+  "name": "chr-mobile-auth-integration",
+  "version": "1.0.0",
+  "description": "Authentication integration for CHR Connect HR mobile app",
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "^1.19.3",
+    "axios": "^1.5.0"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-native": ">=0.60.0"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "authentication",
+    "laravel",
+    "sanctum"
+  ]
+}
